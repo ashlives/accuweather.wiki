@@ -1,4 +1,4 @@
-#Project Setup and Configuration
+# Project Setup and Configuration
 
 ##Dependencies:
 * Java version 1.8
